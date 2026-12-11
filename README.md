@@ -14,26 +14,26 @@ Cell-type-specific chromatin interactions form the foundation of variant-to-gene
 
 The repository is organised according to the main stages of the analysis workflow.
 
-### 01 — Micro-C
+### 01 - Micro-C
 
 - Sequencing data processing and contact map generation
 - Contact map reproducibility
 - A/B compartment analysis
 - Identification of significant chromatin contacts using FitHiC2
 
-### 02 — ATAC-seq
+### 02 - ATAC-seq
 
 - Sequencing data processing using PEPATAC
 - Peak calling and consensus peak generation
 - Chromatin accessibility quantification
 
-### 03 — RNA-seq
+### 03 - RNA-seq
 
 - Sequencing data processing using nf-core/rnaseq
 - Differential gene expression analysis
 - Principal component analysis and sensitivity analyses
 
-### 04 — Integration of functional evidence
+### 04 - Integration of functional evidence
 
 - Selection of PD-associated genetic variants
 - Chromatin interaction-based variant-to-gene mapping
@@ -43,7 +43,7 @@ The repository is organised according to the main stages of the analysis workflo
 - Candidate gene prioritisation
 - Human Phenotype Ontology (HPO) annotation
 
-### 05 — Benchmarking and therapeutic tractability
+### 05 - Benchmarking and therapeutic tractability
 
 - Open Targets Locus-to-Gene (L2G) predictions
 - GP2 polygenic priority scores (PoPS)
@@ -51,7 +51,7 @@ The repository is organised according to the main stages of the analysis workflo
 - ChEMBL pharmacological target comparison
 - PPMI peripheral blood transcriptomic data comparison
 
-### 06 — Figure generation
+### 06 - Figure generation
 
 Scripts used to generate manuscript and supplementary figures.
 
