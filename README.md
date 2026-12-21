@@ -68,5 +68,3 @@ All genomic analyses were performed using the GRCh38/hg38 human reference genome
 ## Citation
 
 Manuscript in preparation.
-## Citation
-
